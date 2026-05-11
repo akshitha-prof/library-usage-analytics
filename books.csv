@@ -1,0 +1,301 @@
+book_id,isbn,title,author,genre,copies,status
+BK2000,978-277558,Data Structures & Algorithms,Author_24,General Knowledge,2,Issued
+BK2001,978-644855,Python Programming,Author_34,Fiction,3,Issued
+BK2002,978-522955,Machine Learning Handbook,Author_28,Engineering,7,Available
+BK2003,978-682092,Database Management Systems,Author_43,General Knowledge,7,Available
+BK2004,978-470965,Engineering Mathematics Vol 1,Author_41,Management,5,Issued
+BK2005,978-103754,Operating Systems Concepts,Author_39,Engineering,7,Issued
+BK2006,978-651332,Computer Networks,Author_22,Engineering,7,Available
+BK2007,978-167260,AI: A Modern Approach,Author_49,General Knowledge,4,Issued
+BK2008,978-166912,Financial Management,Author_17,Management,4,Available
+BK2009,978-356695,Engineering Physics,Author_34,General Knowledge,4,Available
+BK2010,978-632994,Book_11,Author_6,General Knowledge,7,Reserved
+BK2011,978-895326,Book_12,Author_46,Management,5,Available
+BK2012,978-446130,Book_13,Author_6,Fiction,6,Available
+BK2013,978-968374,Book_14,Author_34,Fiction,6,Issued
+BK2014,978-806972,Book_15,Author_1,Science,3,Issued
+BK2015,978-129725,Book_16,Author_10,Fiction,6,Available
+BK2016,978-236998,Book_17,Author_21,Mathematics,6,Available
+BK2017,978-204555,Book_18,Author_5,Management,4,Available
+BK2018,978-361486,Book_19,Author_2,General Knowledge,4,Issued
+BK2019,978-895928,Book_20,Author_22,Fiction,7,Available
+BK2020,978-680735,Book_21,Author_48,Management,3,Available
+BK2021,978-988036,Book_22,Author_2,Management,2,Reserved
+BK2022,978-785166,Book_23,Author_10,Management,3,Available
+BK2023,978-974631,Book_24,Author_34,Mathematics,3,Available
+BK2024,978-665609,Book_25,Author_16,Engineering,5,Available
+BK2025,978-877401,Book_26,Author_48,Fiction,7,Issued
+BK2026,978-333103,Book_27,Author_39,Engineering,5,Available
+BK2027,978-515872,Book_28,Author_22,Science,3,Available
+BK2028,978-155147,Book_29,Author_12,Fiction,3,Issued
+BK2029,978-715684,Book_30,Author_24,Management,3,Available
+BK2030,978-542882,Book_31,Author_47,Reference,6,Available
+BK2031,978-575584,Book_32,Author_40,Management,5,Available
+BK2032,978-400931,Book_33,Author_38,Mathematics,3,Available
+BK2033,978-344839,Book_34,Author_10,Fiction,4,Available
+BK2034,978-556162,Book_35,Author_35,Management,7,Available
+BK2035,978-646015,Book_36,Author_49,Engineering,7,Available
+BK2036,978-863711,Book_37,Author_32,Science,4,Available
+BK2037,978-195081,Book_38,Author_7,Science,7,Issued
+BK2038,978-484865,Book_39,Author_21,Fiction,6,Reserved
+BK2039,978-865418,Book_40,Author_20,Engineering,6,Issued
+BK2040,978-692344,Book_41,Author_26,Engineering,2,Issued
+BK2041,978-758441,Book_42,Author_4,Science,2,Available
+BK2042,978-789556,Book_43,Author_46,Reference,2,Reserved
+BK2043,978-792095,Book_44,Author_22,Science,7,Available
+BK2044,978-860109,Book_45,Author_15,Fiction,6,Reserved
+BK2045,978-180102,Book_46,Author_40,Engineering,6,Reserved
+BK2046,978-256570,Book_47,Author_21,Management,6,Issued
+BK2047,978-701153,Book_48,Author_15,Science,4,Reserved
+BK2048,978-787016,Book_49,Author_22,Engineering,6,Available
+BK2049,978-167695,Book_50,Author_28,Fiction,4,Available
+BK2050,978-531116,Book_51,Author_14,Engineering,2,Available
+BK2051,978-621608,Book_52,Author_27,Engineering,2,Available
+BK2052,978-217235,Book_53,Author_41,Engineering,7,Available
+BK2053,978-540917,Book_54,Author_40,Engineering,2,Issued
+BK2054,978-733065,Book_55,Author_28,Engineering,7,Reserved
+BK2055,978-119033,Book_56,Author_26,Science,3,Available
+BK2056,978-616409,Book_57,Author_49,Mathematics,3,Issued
+BK2057,978-766165,Book_58,Author_2,Management,5,Reserved
+BK2058,978-791211,Book_59,Author_25,Fiction,7,Reserved
+BK2059,978-651120,Book_60,Author_3,Science,5,Reserved
+BK2060,978-294509,Book_61,Author_8,Reference,5,Available
+BK2061,978-477869,Book_62,Author_44,Science,3,Reserved
+BK2062,978-245016,Book_63,Author_33,Engineering,7,Issued
+BK2063,978-382017,Book_64,Author_42,Management,3,Available
+BK2064,978-664660,Book_65,Author_35,Engineering,5,Available
+BK2065,978-189464,Book_66,Author_6,Science,7,Issued
+BK2066,978-770739,Book_67,Author_39,Fiction,5,Available
+BK2067,978-217322,Book_68,Author_23,General Knowledge,6,Issued
+BK2068,978-792111,Book_69,Author_25,Fiction,7,Issued
+BK2069,978-986514,Book_70,Author_43,Mathematics,7,Available
+BK2070,978-845182,Book_71,Author_19,Reference,5,Available
+BK2071,978-891542,Book_72,Author_5,Engineering,6,Issued
+BK2072,978-547557,Book_73,Author_11,Science,4,Available
+BK2073,978-898519,Book_74,Author_12,Science,3,Available
+BK2074,978-516978,Book_75,Author_10,Science,5,Available
+BK2075,978-969049,Book_76,Author_8,Science,7,Available
+BK2076,978-724771,Book_77,Author_24,General Knowledge,3,Reserved
+BK2077,978-623886,Book_78,Author_28,Mathematics,3,Available
+BK2078,978-633884,Book_79,Author_41,Management,3,Issued
+BK2079,978-334627,Book_80,Author_36,Science,4,Available
+BK2080,978-731827,Book_81,Author_37,General Knowledge,2,Available
+BK2081,978-642601,Book_82,Author_21,Reference,5,Issued
+BK2082,978-999607,Book_83,Author_8,General Knowledge,2,Issued
+BK2083,978-821909,Book_84,Author_9,Engineering,2,Available
+BK2084,978-214914,Book_85,Author_47,Management,2,Available
+BK2085,978-647993,Book_86,Author_15,Engineering,3,Available
+BK2086,978-822724,Book_87,Author_48,Science,6,Available
+BK2087,978-959877,Book_88,Author_46,Engineering,3,Issued
+BK2088,978-203892,Book_89,Author_40,Management,3,Available
+BK2089,978-834005,Book_90,Author_18,Mathematics,7,Available
+BK2090,978-364167,Book_91,Author_42,Engineering,7,Available
+BK2091,978-743942,Book_92,Author_20,Science,2,Reserved
+BK2092,978-290868,Book_93,Author_6,Fiction,3,Reserved
+BK2093,978-180073,Book_94,Author_12,Science,2,Available
+BK2094,978-978629,Book_95,Author_2,Engineering,7,Issued
+BK2095,978-688717,Book_96,Author_7,Science,6,Available
+BK2096,978-204195,Book_97,Author_16,Mathematics,5,Available
+BK2097,978-816987,Book_98,Author_3,Engineering,2,Issued
+BK2098,978-133848,Book_99,Author_45,Engineering,6,Reserved
+BK2099,978-389910,Book_100,Author_3,Science,5,Reserved
+BK2100,978-168099,Book_101,Author_27,Reference,4,Available
+BK2101,978-529276,Book_102,Author_43,Management,2,Available
+BK2102,978-169122,Book_103,Author_40,Mathematics,2,Issued
+BK2103,978-771447,Book_104,Author_38,Science,4,Available
+BK2104,978-673156,Book_105,Author_33,Management,4,Available
+BK2105,978-743407,Book_106,Author_28,Engineering,2,Available
+BK2106,978-516441,Book_107,Author_1,Management,4,Issued
+BK2107,978-981718,Book_108,Author_8,General Knowledge,3,Available
+BK2108,978-368787,Book_109,Author_37,Management,5,Available
+BK2109,978-586275,Book_110,Author_32,General Knowledge,5,Reserved
+BK2110,978-398871,Book_111,Author_48,Mathematics,5,Available
+BK2111,978-209079,Book_112,Author_43,Engineering,3,Available
+BK2112,978-952129,Book_113,Author_37,General Knowledge,4,Available
+BK2113,978-116029,Book_114,Author_4,Engineering,6,Available
+BK2114,978-346353,Book_115,Author_30,Fiction,4,Available
+BK2115,978-507442,Book_116,Author_6,Engineering,2,Available
+BK2116,978-294718,Book_117,Author_46,Engineering,7,Issued
+BK2117,978-521947,Book_118,Author_19,Science,5,Available
+BK2118,978-471602,Book_119,Author_32,Science,4,Reserved
+BK2119,978-996816,Book_120,Author_9,Fiction,6,Available
+BK2120,978-168926,Book_121,Author_12,Management,2,Available
+BK2121,978-761357,Book_122,Author_11,Engineering,3,Available
+BK2122,978-417650,Book_123,Author_46,Engineering,3,Available
+BK2123,978-964661,Book_124,Author_16,Management,6,Issued
+BK2124,978-543031,Book_125,Author_1,Science,2,Available
+BK2125,978-142092,Book_126,Author_45,Mathematics,5,Available
+BK2126,978-424683,Book_127,Author_21,Management,4,Issued
+BK2127,978-252889,Book_128,Author_30,General Knowledge,2,Reserved
+BK2128,978-793221,Book_129,Author_13,Mathematics,3,Issued
+BK2129,978-637716,Book_130,Author_34,Science,6,Available
+BK2130,978-275006,Book_131,Author_4,Mathematics,6,Issued
+BK2131,978-870915,Book_132,Author_28,Science,4,Available
+BK2132,978-869727,Book_133,Author_38,Science,6,Available
+BK2133,978-241330,Book_134,Author_31,Mathematics,6,Available
+BK2134,978-157775,Book_135,Author_27,Fiction,2,Available
+BK2135,978-836940,Book_136,Author_5,Mathematics,5,Available
+BK2136,978-367613,Book_137,Author_25,General Knowledge,4,Available
+BK2137,978-390998,Book_138,Author_3,General Knowledge,2,Issued
+BK2138,978-761616,Book_139,Author_33,General Knowledge,5,Available
+BK2139,978-879446,Book_140,Author_4,Fiction,2,Available
+BK2140,978-176256,Book_141,Author_25,Science,7,Available
+BK2141,978-461278,Book_142,Author_20,Management,2,Reserved
+BK2142,978-757011,Book_143,Author_34,Science,6,Available
+BK2143,978-281360,Book_144,Author_26,Management,5,Available
+BK2144,978-446874,Book_145,Author_5,Mathematics,4,Issued
+BK2145,978-518267,Book_146,Author_35,Mathematics,4,Issued
+BK2146,978-389530,Book_147,Author_28,Science,5,Available
+BK2147,978-342634,Book_148,Author_29,Engineering,6,Issued
+BK2148,978-133787,Book_149,Author_9,Fiction,3,Issued
+BK2149,978-645909,Book_150,Author_38,Engineering,2,Issued
+BK2150,978-702272,Book_151,Author_6,General Knowledge,6,Available
+BK2151,978-553008,Book_152,Author_19,Science,7,Issued
+BK2152,978-538469,Book_153,Author_44,Engineering,5,Available
+BK2153,978-920483,Book_154,Author_11,Engineering,2,Available
+BK2154,978-411955,Book_155,Author_2,Management,4,Available
+BK2155,978-130447,Book_156,Author_47,Management,3,Available
+BK2156,978-228046,Book_157,Author_44,Science,7,Available
+BK2157,978-839290,Book_158,Author_44,Engineering,4,Issued
+BK2158,978-616494,Book_159,Author_9,Science,5,Available
+BK2159,978-785614,Book_160,Author_21,Science,2,Available
+BK2160,978-970477,Book_161,Author_24,Mathematics,5,Available
+BK2161,978-741147,Book_162,Author_34,Management,2,Available
+BK2162,978-288490,Book_163,Author_22,Science,6,Reserved
+BK2163,978-507688,Book_164,Author_3,Engineering,3,Available
+BK2164,978-604409,Book_165,Author_12,Reference,6,Available
+BK2165,978-627759,Book_166,Author_28,Fiction,6,Available
+BK2166,978-338404,Book_167,Author_30,Mathematics,5,Available
+BK2167,978-744600,Book_168,Author_26,Engineering,3,Available
+BK2168,978-616595,Book_169,Author_48,Fiction,2,Issued
+BK2169,978-851164,Book_170,Author_21,Engineering,2,Reserved
+BK2170,978-763689,Book_171,Author_28,Fiction,7,Available
+BK2171,978-265937,Book_172,Author_26,Reference,4,Issued
+BK2172,978-146850,Book_173,Author_33,Science,7,Issued
+BK2173,978-416364,Book_174,Author_21,Engineering,7,Issued
+BK2174,978-343306,Book_175,Author_35,Engineering,2,Available
+BK2175,978-193808,Book_176,Author_34,Science,5,Available
+BK2176,978-601597,Book_177,Author_41,Engineering,6,Available
+BK2177,978-761757,Book_178,Author_47,Engineering,6,Issued
+BK2178,978-328981,Book_179,Author_18,Mathematics,6,Issued
+BK2179,978-622220,Book_180,Author_11,Fiction,3,Available
+BK2180,978-790885,Book_181,Author_23,Science,2,Available
+BK2181,978-153072,Book_182,Author_48,General Knowledge,5,Reserved
+BK2182,978-845466,Book_183,Author_22,Engineering,3,Issued
+BK2183,978-708108,Book_184,Author_17,Reference,4,Reserved
+BK2184,978-577746,Book_185,Author_5,Science,5,Issued
+BK2185,978-123284,Book_186,Author_44,General Knowledge,7,Available
+BK2186,978-183369,Book_187,Author_11,Management,5,Available
+BK2187,978-911554,Book_188,Author_30,General Knowledge,5,Issued
+BK2188,978-956985,Book_189,Author_15,Reference,6,Available
+BK2189,978-837266,Book_190,Author_27,Science,5,Available
+BK2190,978-981220,Book_191,Author_35,Reference,7,Issued
+BK2191,978-687100,Book_192,Author_33,Science,7,Available
+BK2192,978-370143,Book_193,Author_20,Science,2,Issued
+BK2193,978-384580,Book_194,Author_16,Science,5,Available
+BK2194,978-929395,Book_195,Author_34,Fiction,6,Reserved
+BK2195,978-757456,Book_196,Author_2,Engineering,5,Available
+BK2196,978-623156,Book_197,Author_35,Management,4,Available
+BK2197,978-869097,Book_198,Author_40,Fiction,4,Issued
+BK2198,978-518495,Book_199,Author_28,Mathematics,6,Available
+BK2199,978-352164,Book_200,Author_47,General Knowledge,2,Issued
+BK2200,978-995331,Book_201,Author_39,Fiction,2,Issued
+BK2201,978-869605,Book_202,Author_6,Science,7,Available
+BK2202,978-388345,Book_203,Author_9,Science,7,Available
+BK2203,978-250787,Book_204,Author_20,Engineering,3,Available
+BK2204,978-260381,Book_205,Author_1,Engineering,6,Available
+BK2205,978-770438,Book_206,Author_8,Science,5,Reserved
+BK2206,978-549830,Book_207,Author_23,Science,6,Issued
+BK2207,978-629393,Book_208,Author_3,Reference,3,Issued
+BK2208,978-456992,Book_209,Author_4,Management,7,Issued
+BK2209,978-889271,Book_210,Author_25,Science,6,Available
+BK2210,978-168920,Book_211,Author_47,Management,6,Reserved
+BK2211,978-930051,Book_212,Author_38,Engineering,7,Issued
+BK2212,978-667109,Book_213,Author_15,Fiction,3,Issued
+BK2213,978-750024,Book_214,Author_21,Management,7,Issued
+BK2214,978-641357,Book_215,Author_35,Fiction,2,Available
+BK2215,978-605659,Book_216,Author_46,Science,5,Issued
+BK2216,978-107531,Book_217,Author_14,Reference,7,Available
+BK2217,978-530267,Book_218,Author_36,General Knowledge,3,Available
+BK2218,978-763096,Book_219,Author_12,Management,4,Available
+BK2219,978-763070,Book_220,Author_17,Management,2,Reserved
+BK2220,978-167155,Book_221,Author_39,Management,4,Issued
+BK2221,978-686712,Book_222,Author_9,Engineering,7,Issued
+BK2222,978-407747,Book_223,Author_35,Science,2,Issued
+BK2223,978-574013,Book_224,Author_13,Engineering,5,Available
+BK2224,978-232503,Book_225,Author_15,Fiction,7,Reserved
+BK2225,978-829963,Book_226,Author_18,Fiction,5,Available
+BK2226,978-792841,Book_227,Author_33,Engineering,6,Available
+BK2227,978-979005,Book_228,Author_6,Reference,4,Available
+BK2228,978-764917,Book_229,Author_27,General Knowledge,2,Issued
+BK2229,978-465446,Book_230,Author_23,Mathematics,5,Issued
+BK2230,978-755522,Book_231,Author_27,Fiction,3,Available
+BK2231,978-119675,Book_232,Author_34,General Knowledge,5,Available
+BK2232,978-173997,Book_233,Author_46,Engineering,3,Issued
+BK2233,978-248087,Book_234,Author_38,Mathematics,7,Available
+BK2234,978-586799,Book_235,Author_14,Engineering,2,Issued
+BK2235,978-619349,Book_236,Author_36,Mathematics,5,Reserved
+BK2236,978-855678,Book_237,Author_8,Science,5,Available
+BK2237,978-240905,Book_238,Author_35,General Knowledge,2,Available
+BK2238,978-370040,Book_239,Author_19,Reference,5,Issued
+BK2239,978-526188,Book_240,Author_30,Engineering,3,Issued
+BK2240,978-411877,Book_241,Author_14,Fiction,5,Available
+BK2241,978-875723,Book_242,Author_20,Reference,4,Reserved
+BK2242,978-666088,Book_243,Author_49,Fiction,7,Available
+BK2243,978-196044,Book_244,Author_25,General Knowledge,6,Available
+BK2244,978-367491,Book_245,Author_40,Management,3,Issued
+BK2245,978-814423,Book_246,Author_24,Science,4,Issued
+BK2246,978-589066,Book_247,Author_14,Science,7,Available
+BK2247,978-758003,Book_248,Author_26,Engineering,2,Issued
+BK2248,978-402929,Book_249,Author_38,Mathematics,3,Available
+BK2249,978-905113,Book_250,Author_23,Science,6,Available
+BK2250,978-466008,Book_251,Author_22,Fiction,7,Available
+BK2251,978-933731,Book_252,Author_48,Fiction,6,Issued
+BK2252,978-117073,Book_253,Author_19,Management,2,Available
+BK2253,978-988736,Book_254,Author_46,General Knowledge,2,Available
+BK2254,978-654970,Book_255,Author_3,Reference,3,Available
+BK2255,978-853158,Book_256,Author_42,Science,5,Issued
+BK2256,978-852254,Book_257,Author_19,General Knowledge,2,Issued
+BK2257,978-507505,Book_258,Author_9,Mathematics,7,Issued
+BK2258,978-215359,Book_259,Author_28,Management,5,Available
+BK2259,978-166707,Book_260,Author_20,Reference,4,Issued
+BK2260,978-351351,Book_261,Author_45,Engineering,6,Available
+BK2261,978-570670,Book_262,Author_7,Engineering,5,Issued
+BK2262,978-338511,Book_263,Author_14,General Knowledge,6,Reserved
+BK2263,978-335718,Book_264,Author_9,Fiction,5,Available
+BK2264,978-689716,Book_265,Author_19,General Knowledge,4,Issued
+BK2265,978-150601,Book_266,Author_47,General Knowledge,2,Available
+BK2266,978-495755,Book_267,Author_14,Engineering,4,Available
+BK2267,978-595479,Book_268,Author_38,General Knowledge,2,Available
+BK2268,978-735775,Book_269,Author_36,Fiction,2,Available
+BK2269,978-778029,Book_270,Author_40,Fiction,6,Available
+BK2270,978-564184,Book_271,Author_17,Management,7,Issued
+BK2271,978-513860,Book_272,Author_30,Reference,4,Available
+BK2272,978-511961,Book_273,Author_9,Engineering,5,Issued
+BK2273,978-351924,Book_274,Author_33,Fiction,4,Available
+BK2274,978-883441,Book_275,Author_25,Mathematics,6,Available
+BK2275,978-914660,Book_276,Author_14,Mathematics,2,Issued
+BK2276,978-623394,Book_277,Author_11,Mathematics,6,Available
+BK2277,978-349430,Book_278,Author_35,Engineering,3,Available
+BK2278,978-527737,Book_279,Author_41,Science,3,Issued
+BK2279,978-222788,Book_280,Author_14,Science,5,Available
+BK2280,978-721527,Book_281,Author_30,Mathematics,6,Available
+BK2281,978-651216,Book_282,Author_41,Science,5,Available
+BK2282,978-380466,Book_283,Author_4,Engineering,5,Reserved
+BK2283,978-550930,Book_284,Author_4,Reference,3,Issued
+BK2284,978-450040,Book_285,Author_28,Engineering,5,Issued
+BK2285,978-162292,Book_286,Author_8,Reference,3,Issued
+BK2286,978-653343,Book_287,Author_2,Mathematics,2,Available
+BK2287,978-405035,Book_288,Author_41,General Knowledge,6,Available
+BK2288,978-706200,Book_289,Author_46,Science,5,Issued
+BK2289,978-761948,Book_290,Author_22,Engineering,3,Available
+BK2290,978-452680,Book_291,Author_41,Mathematics,4,Available
+BK2291,978-368448,Book_292,Author_16,General Knowledge,5,Available
+BK2292,978-631633,Book_293,Author_29,Mathematics,7,Available
+BK2293,978-260372,Book_294,Author_49,Engineering,2,Reserved
+BK2294,978-191006,Book_295,Author_48,Mathematics,2,Available
+BK2295,978-229350,Book_296,Author_30,Mathematics,4,Available
+BK2296,978-788725,Book_297,Author_12,Management,3,Available
+BK2297,978-905878,Book_298,Author_35,Mathematics,5,Reserved
+BK2298,978-888768,Book_299,Author_11,General Knowledge,3,Available
+BK2299,978-948464,Book_300,Author_46,Management,2,Available

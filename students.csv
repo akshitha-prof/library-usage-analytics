@@ -1,0 +1,625 @@
+user_id,name,role,department,year,gender,join_date
+STU1000,Student_0,Student,CSE,3,Male,2022-06-01 00:00:00
+STU1001,Student_1,Student,MBA,2,Female,2022-06-01 12:00:00
+STU1002,Student_2,Student,Mechanical,2,Male,2022-06-02 00:00:00
+STU1003,Student_3,Student,EEE,3,Female,2022-06-02 12:00:00
+STU1004,Student_4,Student,AI & DS,1,Female,2022-06-03 00:00:00
+STU1005,Student_5,Student,AI & DS,1,Female,2022-06-03 12:00:00
+STU1006,Student_6,Student,AI & DS,3,Female,2022-06-04 00:00:00
+STU1007,Student_7,Student,Civil,4,Female,2022-06-04 12:00:00
+STU1008,Student_8,Student,EEE,2,Female,2022-06-05 00:00:00
+STU1009,Student_9,Student,Mechanical,2,Female,2022-06-05 12:00:00
+STU1010,Student_10,Student,AI & DS,1,Female,2022-06-06 00:00:00
+STU1011,Student_11,Student,MBA,2,Female,2022-06-06 12:00:00
+STU1012,Student_12,Student,Civil,2,Female,2022-06-07 00:00:00
+STU1013,Student_13,Student,CSE,1,Male,2022-06-07 12:00:00
+STU1014,Student_14,Student,CSE,1,Female,2022-06-08 00:00:00
+STU1015,Student_15,Student,CSE,2,Female,2022-06-08 12:00:00
+STU1016,Student_16,Student,CSE,1,Female,2022-06-09 00:00:00
+STU1017,Student_17,Student,ECE,2,Female,2022-06-09 12:00:00
+STU1018,Student_18,Student,ECE,1,Female,2022-06-10 00:00:00
+STU1019,Student_19,Student,CSE,2,Female,2022-06-10 12:00:00
+STU1020,Student_20,Student,EEE,1,Female,2022-06-11 00:00:00
+STU1021,Student_21,Student,AI & DS,4,Female,2022-06-11 12:00:00
+STU1022,Student_22,Student,CSE,3,Female,2022-06-12 00:00:00
+STU1023,Student_23,Student,CSE,3,Male,2022-06-12 12:00:00
+STU1024,Student_24,Student,ECE,3,Male,2022-06-13 00:00:00
+STU1025,Student_25,Student,Mechanical,2,Female,2022-06-13 12:00:00
+STU1026,Student_26,Student,CSE,1,Female,2022-06-14 00:00:00
+STU1027,Student_27,Student,ECE,2,Female,2022-06-14 12:00:00
+STU1028,Student_28,Student,EEE,3,Female,2022-06-15 00:00:00
+STU1029,Student_29,Student,AI & DS,3,Male,2022-06-15 12:00:00
+STU1030,Student_30,Student,EEE,2,Female,2022-06-16 00:00:00
+STU1031,Student_31,Student,AI & DS,1,Female,2022-06-16 12:00:00
+STU1032,Student_32,Student,AI & DS,2,Female,2022-06-17 00:00:00
+STU1033,Student_33,Student,MBA,2,Female,2022-06-17 12:00:00
+STU1034,Student_34,Student,MBA,3,Female,2022-06-18 00:00:00
+STU1035,Student_35,Student,Civil,3,Female,2022-06-18 12:00:00
+STU1036,Student_36,Student,CSE,2,Female,2022-06-19 00:00:00
+STU1037,Student_37,Student,AI & DS,4,Female,2022-06-19 12:00:00
+STU1038,Student_38,Student,EEE,3,Female,2022-06-20 00:00:00
+STU1039,Student_39,Student,ECE,1,Female,2022-06-20 12:00:00
+STU1040,Student_40,Student,AI & DS,1,Female,2022-06-21 00:00:00
+STU1041,Student_41,Student,ECE,1,Female,2022-06-21 12:00:00
+STU1042,Student_42,Student,AI & DS,1,Female,2022-06-22 00:00:00
+STU1043,Student_43,Student,MBA,1,Female,2022-06-22 12:00:00
+STU1044,Student_44,Student,CSE,1,Female,2022-06-23 00:00:00
+STU1045,Student_45,Student,EEE,2,Female,2022-06-23 12:00:00
+STU1046,Student_46,Student,CSE,1,Male,2022-06-24 00:00:00
+STU1047,Student_47,Student,ECE,4,Female,2022-06-24 12:00:00
+STU1048,Student_48,Student,ECE,1,Female,2022-06-25 00:00:00
+STU1049,Student_49,Student,CSE,2,Female,2022-06-25 12:00:00
+STU1050,Student_50,Student,MBA,2,Female,2022-06-26 00:00:00
+STU1051,Student_51,Student,Mechanical,4,Female,2022-06-26 12:00:00
+STU1052,Student_52,Student,MBA,1,Female,2022-06-27 00:00:00
+STU1053,Student_53,Student,Civil,2,Male,2022-06-27 12:00:00
+STU1054,Student_54,Student,EEE,4,Female,2022-06-28 00:00:00
+STU1055,Student_55,Student,MBA,4,Female,2022-06-28 12:00:00
+STU1056,Student_56,Student,AI & DS,4,Female,2022-06-29 00:00:00
+STU1057,Student_57,Student,CSE,1,Male,2022-06-29 12:00:00
+STU1058,Student_58,Student,AI & DS,1,Female,2022-06-30 00:00:00
+STU1059,Student_59,Student,CSE,3,Male,2022-06-30 12:00:00
+STU1060,Student_60,Student,CSE,4,Female,2022-07-01 00:00:00
+STU1061,Student_61,Student,CSE,3,Male,2022-07-01 12:00:00
+STU1062,Student_62,Student,Civil,3,Female,2022-07-02 00:00:00
+STU1063,Student_63,Student,CSE,1,Male,2022-07-02 12:00:00
+STU1064,Student_64,Student,CSE,3,Female,2022-07-03 00:00:00
+STU1065,Student_65,Student,ECE,1,Male,2022-07-03 12:00:00
+STU1066,Student_66,Student,AI & DS,2,Female,2022-07-04 00:00:00
+STU1067,Student_67,Student,Civil,2,Female,2022-07-04 12:00:00
+STU1068,Student_68,Student,AI & DS,2,Female,2022-07-05 00:00:00
+STU1069,Student_69,Student,MBA,1,Male,2022-07-05 12:00:00
+STU1070,Student_70,Student,Mechanical,1,Female,2022-07-06 00:00:00
+STU1071,Student_71,Student,CSE,3,Female,2022-07-06 12:00:00
+STU1072,Student_72,Student,AI & DS,2,Female,2022-07-07 00:00:00
+STU1073,Student_73,Student,Civil,3,Female,2022-07-07 12:00:00
+STU1074,Student_74,Student,Mechanical,1,Male,2022-07-08 00:00:00
+STU1075,Student_75,Student,Mechanical,2,Female,2022-07-08 12:00:00
+STU1076,Student_76,Student,Mechanical,2,Male,2022-07-09 00:00:00
+STU1077,Student_77,Student,AI & DS,1,Female,2022-07-09 12:00:00
+STU1078,Student_78,Student,CSE,2,Female,2022-07-10 00:00:00
+STU1079,Student_79,Student,AI & DS,1,Male,2022-07-10 12:00:00
+STU1080,Student_80,Student,Civil,1,Female,2022-07-11 00:00:00
+STU1081,Student_81,Student,EEE,4,Female,2022-07-11 12:00:00
+STU1082,Student_82,Student,CSE,2,Female,2022-07-12 00:00:00
+STU1083,Student_83,Student,AI & DS,4,Female,2022-07-12 12:00:00
+STU1084,Student_84,Student,CSE,1,Female,2022-07-13 00:00:00
+STU1085,Student_85,Student,CSE,3,Male,2022-07-13 12:00:00
+STU1086,Student_86,Student,Mechanical,3,Male,2022-07-14 00:00:00
+STU1087,Student_87,Student,EEE,3,Female,2022-07-14 12:00:00
+STU1088,Student_88,Student,Civil,2,Female,2022-07-15 00:00:00
+STU1089,Student_89,Student,ECE,2,Female,2022-07-15 12:00:00
+STU1090,Student_90,Student,AI & DS,2,Female,2022-07-16 00:00:00
+STU1091,Student_91,Student,Mechanical,4,Female,2022-07-16 12:00:00
+STU1092,Student_92,Student,Mechanical,4,Female,2022-07-17 00:00:00
+STU1093,Student_93,Student,ECE,4,Female,2022-07-17 12:00:00
+STU1094,Student_94,Student,Mechanical,1,Male,2022-07-18 00:00:00
+STU1095,Student_95,Student,ECE,3,Male,2022-07-18 12:00:00
+STU1096,Student_96,Student,ECE,4,Male,2022-07-19 00:00:00
+STU1097,Student_97,Student,CSE,1,Female,2022-07-19 12:00:00
+STU1098,Student_98,Student,AI & DS,1,Female,2022-07-20 00:00:00
+STU1099,Student_99,Student,AI & DS,3,Female,2022-07-20 12:00:00
+STU1100,Student_100,Student,AI & DS,3,Male,2022-07-21 00:00:00
+STU1101,Student_101,Student,EEE,4,Female,2022-07-21 12:00:00
+STU1102,Student_102,Student,CSE,1,Male,2022-07-22 00:00:00
+STU1103,Student_103,Student,ECE,3,Female,2022-07-22 12:00:00
+STU1104,Student_104,Student,MBA,1,Female,2022-07-23 00:00:00
+STU1105,Student_105,Student,CSE,1,Male,2022-07-23 12:00:00
+STU1106,Student_106,Student,CSE,1,Female,2022-07-24 00:00:00
+STU1107,Student_107,Student,Mechanical,4,Male,2022-07-24 12:00:00
+STU1108,Student_108,Student,CSE,3,Male,2022-07-25 00:00:00
+STU1109,Student_109,Student,AI & DS,2,Female,2022-07-25 12:00:00
+STU1110,Student_110,Student,CSE,2,Female,2022-07-26 00:00:00
+STU1111,Student_111,Student,AI & DS,4,Female,2022-07-26 12:00:00
+STU1112,Student_112,Student,MBA,2,Male,2022-07-27 00:00:00
+STU1113,Student_113,Student,Civil,4,Female,2022-07-27 12:00:00
+STU1114,Student_114,Student,EEE,2,Female,2022-07-28 00:00:00
+STU1115,Student_115,Student,Civil,2,Female,2022-07-28 12:00:00
+STU1116,Student_116,Student,Civil,2,Male,2022-07-29 00:00:00
+STU1117,Student_117,Student,CSE,2,Female,2022-07-29 12:00:00
+STU1118,Student_118,Student,Civil,3,Female,2022-07-30 00:00:00
+STU1119,Student_119,Student,ECE,2,Male,2022-07-30 12:00:00
+STU1120,Student_120,Student,Civil,1,Female,2022-07-31 00:00:00
+STU1121,Student_121,Student,Civil,4,Female,2022-07-31 12:00:00
+STU1122,Student_122,Student,CSE,2,Male,2022-08-01 00:00:00
+STU1123,Student_123,Student,AI & DS,2,Female,2022-08-01 12:00:00
+STU1124,Student_124,Student,CSE,4,Male,2022-08-02 00:00:00
+STU1125,Student_125,Student,CSE,3,Female,2022-08-02 12:00:00
+STU1126,Student_126,Student,Civil,1,Female,2022-08-03 00:00:00
+STU1127,Student_127,Student,Civil,4,Male,2022-08-03 12:00:00
+STU1128,Student_128,Student,AI & DS,3,Female,2022-08-04 00:00:00
+STU1129,Student_129,Student,ECE,2,Female,2022-08-04 12:00:00
+STU1130,Student_130,Student,CSE,1,Female,2022-08-05 00:00:00
+STU1131,Student_131,Student,CSE,3,Female,2022-08-05 12:00:00
+STU1132,Student_132,Student,AI & DS,3,Female,2022-08-06 00:00:00
+STU1133,Student_133,Student,CSE,2,Female,2022-08-06 12:00:00
+STU1134,Student_134,Student,MBA,4,Male,2022-08-07 00:00:00
+STU1135,Student_135,Student,CSE,3,Female,2022-08-07 12:00:00
+STU1136,Student_136,Student,ECE,1,Female,2022-08-08 00:00:00
+STU1137,Student_137,Student,Mechanical,2,Female,2022-08-08 12:00:00
+STU1138,Student_138,Student,CSE,1,Male,2022-08-09 00:00:00
+STU1139,Student_139,Student,MBA,3,Female,2022-08-09 12:00:00
+STU1140,Student_140,Student,MBA,1,Male,2022-08-10 00:00:00
+STU1141,Student_141,Student,CSE,3,Female,2022-08-10 12:00:00
+STU1142,Student_142,Student,ECE,3,Female,2022-08-11 00:00:00
+STU1143,Student_143,Student,CSE,4,Female,2022-08-11 12:00:00
+STU1144,Student_144,Student,CSE,2,Female,2022-08-12 00:00:00
+STU1145,Student_145,Student,AI & DS,4,Female,2022-08-12 12:00:00
+STU1146,Student_146,Student,EEE,1,Female,2022-08-13 00:00:00
+STU1147,Student_147,Student,ECE,4,Male,2022-08-13 12:00:00
+STU1148,Student_148,Student,AI & DS,1,Female,2022-08-14 00:00:00
+STU1149,Student_149,Student,CSE,2,Female,2022-08-14 12:00:00
+STU1150,Student_150,Student,MBA,3,Female,2022-08-15 00:00:00
+STU1151,Student_151,Student,CSE,1,Female,2022-08-15 12:00:00
+STU1152,Student_152,Student,AI & DS,1,Female,2022-08-16 00:00:00
+STU1153,Student_153,Student,ECE,3,Female,2022-08-16 12:00:00
+STU1154,Student_154,Student,MBA,3,Female,2022-08-17 00:00:00
+STU1155,Student_155,Student,CSE,3,Male,2022-08-17 12:00:00
+STU1156,Student_156,Student,EEE,3,Female,2022-08-18 00:00:00
+STU1157,Student_157,Student,Mechanical,2,Female,2022-08-18 12:00:00
+STU1158,Student_158,Student,CSE,1,Male,2022-08-19 00:00:00
+STU1159,Student_159,Student,Mechanical,2,Male,2022-08-19 12:00:00
+STU1160,Student_160,Student,CSE,1,Female,2022-08-20 00:00:00
+STU1161,Student_161,Student,EEE,4,Male,2022-08-20 12:00:00
+STU1162,Student_162,Student,EEE,3,Female,2022-08-21 00:00:00
+STU1163,Student_163,Student,ECE,2,Female,2022-08-21 12:00:00
+STU1164,Student_164,Student,AI & DS,2,Female,2022-08-22 00:00:00
+STU1165,Student_165,Student,Civil,4,Female,2022-08-22 12:00:00
+STU1166,Student_166,Student,CSE,1,Female,2022-08-23 00:00:00
+STU1167,Student_167,Student,CSE,3,Male,2022-08-23 12:00:00
+STU1168,Student_168,Student,AI & DS,2,Female,2022-08-24 00:00:00
+STU1169,Student_169,Student,EEE,3,Female,2022-08-24 12:00:00
+STU1170,Student_170,Student,EEE,1,Female,2022-08-25 00:00:00
+STU1171,Student_171,Student,AI & DS,4,Male,2022-08-25 12:00:00
+STU1172,Student_172,Student,ECE,4,Female,2022-08-26 00:00:00
+STU1173,Student_173,Student,CSE,3,Female,2022-08-26 12:00:00
+STU1174,Student_174,Student,EEE,3,Female,2022-08-27 00:00:00
+STU1175,Student_175,Student,AI & DS,4,Female,2022-08-27 12:00:00
+STU1176,Student_176,Student,EEE,3,Male,2022-08-28 00:00:00
+STU1177,Student_177,Student,CSE,1,Male,2022-08-28 12:00:00
+STU1178,Student_178,Student,MBA,3,Female,2022-08-29 00:00:00
+STU1179,Student_179,Student,AI & DS,3,Male,2022-08-29 12:00:00
+STU1180,Student_180,Student,CSE,2,Female,2022-08-30 00:00:00
+STU1181,Student_181,Student,AI & DS,3,Male,2022-08-30 12:00:00
+STU1182,Student_182,Student,MBA,4,Female,2022-08-31 00:00:00
+STU1183,Student_183,Student,Civil,4,Female,2022-08-31 12:00:00
+STU1184,Student_184,Student,CSE,2,Female,2022-09-01 00:00:00
+STU1185,Student_185,Student,EEE,1,Female,2022-09-01 12:00:00
+STU1186,Student_186,Student,Civil,4,Female,2022-09-02 00:00:00
+STU1187,Student_187,Student,ECE,4,Female,2022-09-02 12:00:00
+STU1188,Student_188,Student,ECE,1,Female,2022-09-03 00:00:00
+STU1189,Student_189,Student,CSE,4,Female,2022-09-03 12:00:00
+STU1190,Student_190,Student,AI & DS,4,Female,2022-09-04 00:00:00
+STU1191,Student_191,Student,Civil,2,Female,2022-09-04 12:00:00
+STU1192,Student_192,Student,MBA,3,Male,2022-09-05 00:00:00
+STU1193,Student_193,Student,EEE,2,Female,2022-09-05 12:00:00
+STU1194,Student_194,Student,CSE,1,Female,2022-09-06 00:00:00
+STU1195,Student_195,Student,CSE,2,Female,2022-09-06 12:00:00
+STU1196,Student_196,Student,Mechanical,4,Male,2022-09-07 00:00:00
+STU1197,Student_197,Student,Civil,1,Female,2022-09-07 12:00:00
+STU1198,Student_198,Student,Civil,2,Female,2022-09-08 00:00:00
+STU1199,Student_199,Student,Mechanical,2,Male,2022-09-08 12:00:00
+STU1200,Student_200,Student,EEE,2,Male,2022-09-09 00:00:00
+STU1201,Student_201,Student,AI & DS,4,Female,2022-09-09 12:00:00
+STU1202,Student_202,Student,AI & DS,2,Female,2022-09-10 00:00:00
+STU1203,Student_203,Student,Civil,2,Female,2022-09-10 12:00:00
+STU1204,Student_204,Student,EEE,3,Male,2022-09-11 00:00:00
+STU1205,Student_205,Student,AI & DS,2,Female,2022-09-11 12:00:00
+STU1206,Student_206,Student,AI & DS,1,Female,2022-09-12 00:00:00
+STU1207,Student_207,Student,EEE,2,Male,2022-09-12 12:00:00
+STU1208,Student_208,Student,AI & DS,1,Female,2022-09-13 00:00:00
+STU1209,Student_209,Student,AI & DS,1,Female,2022-09-13 12:00:00
+STU1210,Student_210,Student,ECE,2,Female,2022-09-14 00:00:00
+STU1211,Student_211,Student,EEE,2,Female,2022-09-14 12:00:00
+STU1212,Student_212,Student,EEE,4,Female,2022-09-15 00:00:00
+STU1213,Student_213,Student,CSE,2,Female,2022-09-15 12:00:00
+STU1214,Student_214,Student,Mechanical,3,Female,2022-09-16 00:00:00
+STU1215,Student_215,Student,CSE,3,Female,2022-09-16 12:00:00
+STU1216,Student_216,Student,CSE,1,Male,2022-09-17 00:00:00
+STU1217,Student_217,Student,Mechanical,3,Female,2022-09-17 12:00:00
+STU1218,Student_218,Student,EEE,1,Male,2022-09-18 00:00:00
+STU1219,Student_219,Student,Civil,4,Female,2022-09-18 12:00:00
+STU1220,Student_220,Student,EEE,1,Male,2022-09-19 00:00:00
+STU1221,Student_221,Student,ECE,2,Male,2022-09-19 12:00:00
+STU1222,Student_222,Student,AI & DS,1,Female,2022-09-20 00:00:00
+STU1223,Student_223,Student,CSE,4,Male,2022-09-20 12:00:00
+STU1224,Student_224,Student,CSE,2,Male,2022-09-21 00:00:00
+STU1225,Student_225,Student,CSE,3,Female,2022-09-21 12:00:00
+STU1226,Student_226,Student,MBA,1,Female,2022-09-22 00:00:00
+STU1227,Student_227,Student,CSE,3,Female,2022-09-22 12:00:00
+STU1228,Student_228,Student,Civil,1,Male,2022-09-23 00:00:00
+STU1229,Student_229,Student,EEE,4,Male,2022-09-23 12:00:00
+STU1230,Student_230,Student,Mechanical,1,Male,2022-09-24 00:00:00
+STU1231,Student_231,Student,ECE,1,Female,2022-09-24 12:00:00
+STU1232,Student_232,Student,ECE,1,Male,2022-09-25 00:00:00
+STU1233,Student_233,Student,ECE,2,Female,2022-09-25 12:00:00
+STU1234,Student_234,Student,CSE,3,Female,2022-09-26 00:00:00
+STU1235,Student_235,Student,Mechanical,1,Female,2022-09-26 12:00:00
+STU1236,Student_236,Student,CSE,3,Female,2022-09-27 00:00:00
+STU1237,Student_237,Student,AI & DS,2,Female,2022-09-27 12:00:00
+STU1238,Student_238,Student,EEE,2,Female,2022-09-28 00:00:00
+STU1239,Student_239,Student,AI & DS,2,Female,2022-09-28 12:00:00
+STU1240,Student_240,Student,MBA,2,Female,2022-09-29 00:00:00
+STU1241,Student_241,Student,MBA,3,Female,2022-09-29 12:00:00
+STU1242,Student_242,Student,MBA,1,Female,2022-09-30 00:00:00
+STU1243,Student_243,Student,CSE,1,Female,2022-09-30 12:00:00
+STU1244,Student_244,Student,AI & DS,4,Female,2022-10-01 00:00:00
+STU1245,Student_245,Student,MBA,4,Female,2022-10-01 12:00:00
+STU1246,Student_246,Student,CSE,2,Female,2022-10-02 00:00:00
+STU1247,Student_247,Student,MBA,1,Female,2022-10-02 12:00:00
+STU1248,Student_248,Student,MBA,3,Female,2022-10-03 00:00:00
+STU1249,Student_249,Student,Civil,2,Female,2022-10-03 12:00:00
+STU1250,Student_250,Student,CSE,1,Female,2022-10-04 00:00:00
+STU1251,Student_251,Student,CSE,1,Male,2022-10-04 12:00:00
+STU1252,Student_252,Student,Civil,3,Female,2022-10-05 00:00:00
+STU1253,Student_253,Student,CSE,3,Female,2022-10-05 12:00:00
+STU1254,Student_254,Student,AI & DS,1,Female,2022-10-06 00:00:00
+STU1255,Student_255,Student,ECE,1,Female,2022-10-06 12:00:00
+STU1256,Student_256,Student,MBA,1,Female,2022-10-07 00:00:00
+STU1257,Student_257,Student,EEE,3,Female,2022-10-07 12:00:00
+STU1258,Student_258,Student,ECE,1,Female,2022-10-08 00:00:00
+STU1259,Student_259,Student,AI & DS,1,Female,2022-10-08 12:00:00
+STU1260,Student_260,Student,EEE,3,Female,2022-10-09 00:00:00
+STU1261,Student_261,Student,MBA,1,Male,2022-10-09 12:00:00
+STU1262,Student_262,Student,AI & DS,3,Male,2022-10-10 00:00:00
+STU1263,Student_263,Student,ECE,1,Female,2022-10-10 12:00:00
+STU1264,Student_264,Student,Civil,1,Male,2022-10-11 00:00:00
+STU1265,Student_265,Student,Mechanical,1,Female,2022-10-11 12:00:00
+STU1266,Student_266,Student,EEE,3,Female,2022-10-12 00:00:00
+STU1267,Student_267,Student,Mechanical,4,Female,2022-10-12 12:00:00
+STU1268,Student_268,Student,CSE,4,Female,2022-10-13 00:00:00
+STU1269,Student_269,Student,CSE,2,Male,2022-10-13 12:00:00
+STU1270,Student_270,Student,Civil,3,Female,2022-10-14 00:00:00
+STU1271,Student_271,Student,Civil,1,Male,2022-10-14 12:00:00
+STU1272,Student_272,Student,Civil,2,Female,2022-10-15 00:00:00
+STU1273,Student_273,Student,MBA,4,Male,2022-10-15 12:00:00
+STU1274,Student_274,Student,ECE,1,Female,2022-10-16 00:00:00
+STU1275,Student_275,Student,ECE,1,Female,2022-10-16 12:00:00
+STU1276,Student_276,Student,Mechanical,1,Female,2022-10-17 00:00:00
+STU1277,Student_277,Student,EEE,1,Female,2022-10-17 12:00:00
+STU1278,Student_278,Student,Mechanical,1,Female,2022-10-18 00:00:00
+STU1279,Student_279,Student,Mechanical,3,Female,2022-10-18 12:00:00
+STU1280,Student_280,Student,Civil,2,Male,2022-10-19 00:00:00
+STU1281,Student_281,Student,CSE,4,Female,2022-10-19 12:00:00
+STU1282,Student_282,Student,CSE,4,Female,2022-10-20 00:00:00
+STU1283,Student_283,Student,AI & DS,2,Female,2022-10-20 12:00:00
+STU1284,Student_284,Student,ECE,1,Female,2022-10-21 00:00:00
+STU1285,Student_285,Student,AI & DS,2,Female,2022-10-21 12:00:00
+STU1286,Student_286,Student,ECE,3,Female,2022-10-22 00:00:00
+STU1287,Student_287,Student,ECE,1,Female,2022-10-22 12:00:00
+STU1288,Student_288,Student,CSE,3,Female,2022-10-23 00:00:00
+STU1289,Student_289,Student,EEE,2,Female,2022-10-23 12:00:00
+STU1290,Student_290,Student,AI & DS,3,Female,2022-10-24 00:00:00
+STU1291,Student_291,Student,AI & DS,2,Female,2022-10-24 12:00:00
+STU1292,Student_292,Student,Civil,2,Female,2022-10-25 00:00:00
+STU1293,Student_293,Student,CSE,4,Female,2022-10-25 12:00:00
+STU1294,Student_294,Student,AI & DS,3,Female,2022-10-26 00:00:00
+STU1295,Student_295,Student,ECE,1,Female,2022-10-26 12:00:00
+STU1296,Student_296,Student,Mechanical,4,Male,2022-10-27 00:00:00
+STU1297,Student_297,Student,CSE,2,Female,2022-10-27 12:00:00
+STU1298,Student_298,Student,EEE,4,Male,2022-10-28 00:00:00
+STU1299,Student_299,Student,AI & DS,3,Female,2022-10-28 12:00:00
+STU1300,Student_300,Student,AI & DS,2,Female,2022-10-29 00:00:00
+STU1301,Student_301,Student,ECE,1,Female,2022-10-29 12:00:00
+STU1302,Student_302,Student,ECE,1,Male,2022-10-30 00:00:00
+STU1303,Student_303,Student,EEE,2,Female,2022-10-30 12:00:00
+STU1304,Student_304,Student,Mechanical,3,Male,2022-10-31 00:00:00
+STU1305,Student_305,Student,MBA,1,Male,2022-10-31 12:00:00
+STU1306,Student_306,Student,ECE,1,Female,2022-11-01 00:00:00
+STU1307,Student_307,Student,CSE,4,Female,2022-11-01 12:00:00
+STU1308,Student_308,Student,Mechanical,4,Female,2022-11-02 00:00:00
+STU1309,Student_309,Student,CSE,2,Female,2022-11-02 12:00:00
+STU1310,Student_310,Student,ECE,1,Male,2022-11-03 00:00:00
+STU1311,Student_311,Student,AI & DS,1,Male,2022-11-03 12:00:00
+STU1312,Student_312,Student,AI & DS,1,Female,2022-11-04 00:00:00
+STU1313,Student_313,Student,MBA,4,Female,2022-11-04 12:00:00
+STU1314,Student_314,Student,Civil,1,Male,2022-11-05 00:00:00
+STU1315,Student_315,Student,EEE,3,Female,2022-11-05 12:00:00
+STU1316,Student_316,Student,CSE,1,Male,2022-11-06 00:00:00
+STU1317,Student_317,Student,AI & DS,3,Female,2022-11-06 12:00:00
+STU1318,Student_318,Student,AI & DS,3,Female,2022-11-07 00:00:00
+STU1319,Student_319,Student,CSE,4,Female,2022-11-07 12:00:00
+STU1320,Student_320,Student,ECE,1,Female,2022-11-08 00:00:00
+STU1321,Student_321,Student,Mechanical,1,Female,2022-11-08 12:00:00
+STU1322,Student_322,Student,EEE,1,Female,2022-11-09 00:00:00
+STU1323,Student_323,Student,CSE,4,Female,2022-11-09 12:00:00
+STU1324,Student_324,Student,MBA,4,Male,2022-11-10 00:00:00
+STU1325,Student_325,Student,Mechanical,3,Male,2022-11-10 12:00:00
+STU1326,Student_326,Student,ECE,3,Female,2022-11-11 00:00:00
+STU1327,Student_327,Student,EEE,3,Female,2022-11-11 12:00:00
+STU1328,Student_328,Student,CSE,1,Female,2022-11-12 00:00:00
+STU1329,Student_329,Student,CSE,4,Female,2022-11-12 12:00:00
+STU1330,Student_330,Student,CSE,2,Female,2022-11-13 00:00:00
+STU1331,Student_331,Student,Mechanical,2,Female,2022-11-13 12:00:00
+STU1332,Student_332,Student,AI & DS,2,Female,2022-11-14 00:00:00
+STU1333,Student_333,Student,AI & DS,1,Female,2022-11-14 12:00:00
+STU1334,Student_334,Student,AI & DS,1,Female,2022-11-15 00:00:00
+STU1335,Student_335,Student,AI & DS,3,Female,2022-11-15 12:00:00
+STU1336,Student_336,Student,Civil,1,Male,2022-11-16 00:00:00
+STU1337,Student_337,Student,Mechanical,3,Female,2022-11-16 12:00:00
+STU1338,Student_338,Student,ECE,1,Female,2022-11-17 00:00:00
+STU1339,Student_339,Student,AI & DS,2,Female,2022-11-17 12:00:00
+STU1340,Student_340,Student,ECE,2,Female,2022-11-18 00:00:00
+STU1341,Student_341,Student,ECE,2,Female,2022-11-18 12:00:00
+STU1342,Student_342,Student,AI & DS,3,Female,2022-11-19 00:00:00
+STU1343,Student_343,Student,ECE,2,Male,2022-11-19 12:00:00
+STU1344,Student_344,Student,CSE,3,Female,2022-11-20 00:00:00
+STU1345,Student_345,Student,EEE,2,Female,2022-11-20 12:00:00
+STU1346,Student_346,Student,EEE,3,Male,2022-11-21 00:00:00
+STU1347,Student_347,Student,AI & DS,4,Female,2022-11-21 12:00:00
+STU1348,Student_348,Student,CSE,3,Female,2022-11-22 00:00:00
+STU1349,Student_349,Student,EEE,1,Female,2022-11-22 12:00:00
+STU1350,Student_350,Student,ECE,1,Female,2022-11-23 00:00:00
+STU1351,Student_351,Student,Civil,1,Male,2022-11-23 12:00:00
+STU1352,Student_352,Student,EEE,3,Female,2022-11-24 00:00:00
+STU1353,Student_353,Student,AI & DS,1,Female,2022-11-24 12:00:00
+STU1354,Student_354,Student,AI & DS,2,Female,2022-11-25 00:00:00
+STU1355,Student_355,Student,EEE,3,Female,2022-11-25 12:00:00
+STU1356,Student_356,Student,AI & DS,2,Female,2022-11-26 00:00:00
+STU1357,Student_357,Student,EEE,3,Female,2022-11-26 12:00:00
+STU1358,Student_358,Student,MBA,1,Female,2022-11-27 00:00:00
+STU1359,Student_359,Student,ECE,1,Male,2022-11-27 12:00:00
+STU1360,Student_360,Student,CSE,3,Female,2022-11-28 00:00:00
+STU1361,Student_361,Student,EEE,2,Female,2022-11-28 12:00:00
+STU1362,Student_362,Student,ECE,3,Male,2022-11-29 00:00:00
+STU1363,Student_363,Student,ECE,2,Female,2022-11-29 12:00:00
+STU1364,Student_364,Student,MBA,1,Female,2022-11-30 00:00:00
+STU1365,Student_365,Student,CSE,4,Female,2022-11-30 12:00:00
+STU1366,Student_366,Student,MBA,3,Female,2022-12-01 00:00:00
+STU1367,Student_367,Student,MBA,3,Female,2022-12-01 12:00:00
+STU1368,Student_368,Student,CSE,1,Male,2022-12-02 00:00:00
+STU1369,Student_369,Student,AI & DS,3,Female,2022-12-02 12:00:00
+STU1370,Student_370,Student,AI & DS,2,Female,2022-12-03 00:00:00
+STU1371,Student_371,Student,AI & DS,1,Male,2022-12-03 12:00:00
+STU1372,Student_372,Student,AI & DS,4,Female,2022-12-04 00:00:00
+STU1373,Student_373,Student,EEE,1,Female,2022-12-04 12:00:00
+STU1374,Student_374,Student,AI & DS,4,Female,2022-12-05 00:00:00
+STU1375,Student_375,Student,CSE,2,Male,2022-12-05 12:00:00
+STU1376,Student_376,Student,Civil,1,Female,2022-12-06 00:00:00
+STU1377,Student_377,Student,AI & DS,2,Female,2022-12-06 12:00:00
+STU1378,Student_378,Student,Civil,4,Female,2022-12-07 00:00:00
+STU1379,Student_379,Student,CSE,3,Female,2022-12-07 12:00:00
+STU1380,Student_380,Student,AI & DS,4,Female,2022-12-08 00:00:00
+STU1381,Student_381,Student,EEE,3,Female,2022-12-08 12:00:00
+STU1382,Student_382,Student,EEE,3,Male,2022-12-09 00:00:00
+STU1383,Student_383,Student,Civil,4,Female,2022-12-09 12:00:00
+STU1384,Student_384,Student,Mechanical,1,Female,2022-12-10 00:00:00
+STU1385,Student_385,Student,Civil,2,Male,2022-12-10 12:00:00
+STU1386,Student_386,Student,CSE,1,Male,2022-12-11 00:00:00
+STU1387,Student_387,Student,AI & DS,4,Female,2022-12-11 12:00:00
+STU1388,Student_388,Student,Mechanical,4,Female,2022-12-12 00:00:00
+STU1389,Student_389,Student,Civil,1,Female,2022-12-12 12:00:00
+STU1390,Student_390,Student,MBA,3,Male,2022-12-13 00:00:00
+STU1391,Student_391,Student,CSE,4,Male,2022-12-13 12:00:00
+STU1392,Student_392,Student,CSE,1,Female,2022-12-14 00:00:00
+STU1393,Student_393,Student,Mechanical,3,Male,2022-12-14 12:00:00
+STU1394,Student_394,Student,CSE,4,Female,2022-12-15 00:00:00
+STU1395,Student_395,Student,MBA,1,Female,2022-12-15 12:00:00
+STU1396,Student_396,Student,Civil,3,Female,2022-12-16 00:00:00
+STU1397,Student_397,Student,CSE,2,Male,2022-12-16 12:00:00
+STU1398,Student_398,Student,Mechanical,4,Female,2022-12-17 00:00:00
+STU1399,Student_399,Student,Mechanical,4,Male,2022-12-17 12:00:00
+STU1400,Student_400,Student,AI & DS,4,Male,2022-12-18 00:00:00
+STU1401,Student_401,Student,MBA,2,Female,2022-12-18 12:00:00
+STU1402,Student_402,Student,ECE,4,Female,2022-12-19 00:00:00
+STU1403,Student_403,Student,Civil,4,Female,2022-12-19 12:00:00
+STU1404,Student_404,Student,CSE,2,Female,2022-12-20 00:00:00
+STU1405,Student_405,Student,Civil,4,Female,2022-12-20 12:00:00
+STU1406,Student_406,Student,CSE,1,Female,2022-12-21 00:00:00
+STU1407,Student_407,Student,AI & DS,3,Male,2022-12-21 12:00:00
+STU1408,Student_408,Student,MBA,1,Female,2022-12-22 00:00:00
+STU1409,Student_409,Student,AI & DS,1,Female,2022-12-22 12:00:00
+STU1410,Student_410,Student,CSE,1,Female,2022-12-23 00:00:00
+STU1411,Student_411,Student,MBA,3,Female,2022-12-23 12:00:00
+STU1412,Student_412,Student,MBA,2,Female,2022-12-24 00:00:00
+STU1413,Student_413,Student,ECE,3,Female,2022-12-24 12:00:00
+STU1414,Student_414,Student,EEE,1,Male,2022-12-25 00:00:00
+STU1415,Student_415,Student,ECE,2,Female,2022-12-25 12:00:00
+STU1416,Student_416,Student,CSE,2,Male,2022-12-26 00:00:00
+STU1417,Student_417,Student,CSE,3,Male,2022-12-26 12:00:00
+STU1418,Student_418,Student,EEE,2,Female,2022-12-27 00:00:00
+STU1419,Student_419,Student,Mechanical,3,Male,2022-12-27 12:00:00
+STU1420,Student_420,Student,Mechanical,4,Female,2022-12-28 00:00:00
+STU1421,Student_421,Student,Mechanical,3,Male,2022-12-28 12:00:00
+STU1422,Student_422,Student,AI & DS,1,Female,2022-12-29 00:00:00
+STU1423,Student_423,Student,ECE,1,Male,2022-12-29 12:00:00
+STU1424,Student_424,Student,AI & DS,4,Male,2022-12-30 00:00:00
+STU1425,Student_425,Student,ECE,1,Male,2022-12-30 12:00:00
+STU1426,Student_426,Student,ECE,4,Male,2022-12-31 00:00:00
+STU1427,Student_427,Student,Civil,2,Female,2022-12-31 12:00:00
+STU1428,Student_428,Student,CSE,4,Female,2023-01-01 00:00:00
+STU1429,Student_429,Student,AI & DS,3,Female,2023-01-01 12:00:00
+STU1430,Student_430,Student,AI & DS,4,Female,2023-01-02 00:00:00
+STU1431,Student_431,Student,Mechanical,2,Female,2023-01-02 12:00:00
+STU1432,Student_432,Student,EEE,3,Female,2023-01-03 00:00:00
+STU1433,Student_433,Student,AI & DS,2,Male,2023-01-03 12:00:00
+STU1434,Student_434,Student,AI & DS,2,Female,2023-01-04 00:00:00
+STU1435,Student_435,Student,Mechanical,3,Male,2023-01-04 12:00:00
+STU1436,Student_436,Student,AI & DS,4,Female,2023-01-05 00:00:00
+STU1437,Student_437,Student,Civil,4,Male,2023-01-05 12:00:00
+STU1438,Student_438,Student,Mechanical,3,Male,2023-01-06 00:00:00
+STU1439,Student_439,Student,AI & DS,2,Female,2023-01-06 12:00:00
+STU1440,Student_440,Student,AI & DS,2,Female,2023-01-07 00:00:00
+STU1441,Student_441,Student,MBA,3,Male,2023-01-07 12:00:00
+STU1442,Student_442,Student,CSE,1,Female,2023-01-08 00:00:00
+STU1443,Student_443,Student,CSE,1,Female,2023-01-08 12:00:00
+STU1444,Student_444,Student,Civil,2,Female,2023-01-09 00:00:00
+STU1445,Student_445,Student,MBA,2,Female,2023-01-09 12:00:00
+STU1446,Student_446,Student,MBA,2,Female,2023-01-10 00:00:00
+STU1447,Student_447,Student,Mechanical,1,Female,2023-01-10 12:00:00
+STU1448,Student_448,Student,CSE,1,Female,2023-01-11 00:00:00
+STU1449,Student_449,Student,AI & DS,1,Female,2023-01-11 12:00:00
+STU1450,Student_450,Student,Mechanical,4,Male,2023-01-12 00:00:00
+STU1451,Student_451,Student,ECE,2,Female,2023-01-12 12:00:00
+STU1452,Student_452,Student,CSE,2,Male,2023-01-13 00:00:00
+STU1453,Student_453,Student,MBA,3,Female,2023-01-13 12:00:00
+STU1454,Student_454,Student,AI & DS,1,Female,2023-01-14 00:00:00
+STU1455,Student_455,Student,ECE,4,Female,2023-01-14 12:00:00
+STU1456,Student_456,Student,AI & DS,3,Female,2023-01-15 00:00:00
+STU1457,Student_457,Student,ECE,1,Female,2023-01-15 12:00:00
+STU1458,Student_458,Student,AI & DS,2,Female,2023-01-16 00:00:00
+STU1459,Student_459,Student,AI & DS,4,Female,2023-01-16 12:00:00
+STU1460,Student_460,Student,AI & DS,4,Female,2023-01-17 00:00:00
+STU1461,Student_461,Student,EEE,2,Female,2023-01-17 12:00:00
+STU1462,Student_462,Student,Mechanical,3,Female,2023-01-18 00:00:00
+STU1463,Student_463,Student,EEE,1,Female,2023-01-18 12:00:00
+STU1464,Student_464,Student,MBA,4,Male,2023-01-19 00:00:00
+STU1465,Student_465,Student,CSE,1,Female,2023-01-19 12:00:00
+STU1466,Student_466,Student,CSE,4,Female,2023-01-20 00:00:00
+STU1467,Student_467,Student,Civil,3,Male,2023-01-20 12:00:00
+STU1468,Student_468,Student,CSE,3,Female,2023-01-21 00:00:00
+STU1469,Student_469,Student,MBA,2,Female,2023-01-21 12:00:00
+STU1470,Student_470,Student,AI & DS,1,Male,2023-01-22 00:00:00
+STU1471,Student_471,Student,MBA,1,Female,2023-01-22 12:00:00
+STU1472,Student_472,Student,AI & DS,1,Female,2023-01-23 00:00:00
+STU1473,Student_473,Student,Civil,1,Female,2023-01-23 12:00:00
+STU1474,Student_474,Student,ECE,3,Female,2023-01-24 00:00:00
+STU1475,Student_475,Student,MBA,2,Female,2023-01-24 12:00:00
+STU1476,Student_476,Student,AI & DS,1,Female,2023-01-25 00:00:00
+STU1477,Student_477,Student,ECE,4,Female,2023-01-25 12:00:00
+STU1478,Student_478,Student,MBA,4,Female,2023-01-26 00:00:00
+STU1479,Student_479,Student,ECE,4,Male,2023-01-26 12:00:00
+STU1480,Student_480,Student,EEE,4,Male,2023-01-27 00:00:00
+STU1481,Student_481,Student,EEE,1,Female,2023-01-27 12:00:00
+STU1482,Student_482,Student,ECE,2,Female,2023-01-28 00:00:00
+STU1483,Student_483,Student,EEE,3,Female,2023-01-28 12:00:00
+STU1484,Student_484,Student,EEE,3,Female,2023-01-29 00:00:00
+STU1485,Student_485,Student,MBA,1,Female,2023-01-29 12:00:00
+STU1486,Student_486,Student,AI & DS,4,Female,2023-01-30 00:00:00
+STU1487,Student_487,Student,CSE,1,Male,2023-01-30 12:00:00
+STU1488,Student_488,Student,MBA,1,Female,2023-01-31 00:00:00
+STU1489,Student_489,Student,Civil,2,Female,2023-01-31 12:00:00
+STU1490,Student_490,Student,ECE,3,Female,2023-02-01 00:00:00
+STU1491,Student_491,Student,EEE,3,Female,2023-02-01 12:00:00
+STU1492,Student_492,Student,CSE,1,Male,2023-02-02 00:00:00
+STU1493,Student_493,Student,CSE,4,Male,2023-02-02 12:00:00
+STU1494,Student_494,Student,ECE,1,Male,2023-02-03 00:00:00
+STU1495,Student_495,Student,CSE,1,Female,2023-02-03 12:00:00
+STU1496,Student_496,Student,EEE,4,Female,2023-02-04 00:00:00
+STU1497,Student_497,Student,AI & DS,4,Female,2023-02-04 12:00:00
+STU1498,Student_498,Student,MBA,4,Female,2023-02-05 00:00:00
+STU1499,Student_499,Student,MBA,4,Female,2023-02-05 12:00:00
+STU1500,Student_500,Student,EEE,3,Male,2023-02-06 00:00:00
+STU1501,Student_501,Student,ECE,3,Female,2023-02-06 12:00:00
+STU1502,Student_502,Student,CSE,1,Female,2023-02-07 00:00:00
+STU1503,Student_503,Student,Civil,2,Female,2023-02-07 12:00:00
+STU1504,Student_504,Student,EEE,2,Female,2023-02-08 00:00:00
+STU1505,Student_505,Student,AI & DS,1,Female,2023-02-08 12:00:00
+STU1506,Student_506,Student,MBA,3,Male,2023-02-09 00:00:00
+STU1507,Student_507,Student,Civil,2,Male,2023-02-09 12:00:00
+STU1508,Student_508,Student,MBA,1,Male,2023-02-10 00:00:00
+STU1509,Student_509,Student,Mechanical,1,Female,2023-02-10 12:00:00
+STU1510,Student_510,Student,EEE,3,Female,2023-02-11 00:00:00
+STU1511,Student_511,Student,CSE,1,Female,2023-02-11 12:00:00
+STU1512,Student_512,Student,MBA,4,Female,2023-02-12 00:00:00
+STU1513,Student_513,Student,Civil,2,Male,2023-02-12 12:00:00
+STU1514,Student_514,Student,AI & DS,2,Female,2023-02-13 00:00:00
+STU1515,Student_515,Student,AI & DS,3,Female,2023-02-13 12:00:00
+STU1516,Student_516,Student,CSE,4,Female,2023-02-14 00:00:00
+STU1517,Student_517,Student,Civil,2,Female,2023-02-14 12:00:00
+STU1518,Student_518,Student,MBA,3,Male,2023-02-15 00:00:00
+STU1519,Student_519,Student,AI & DS,3,Female,2023-02-15 12:00:00
+STU1520,Student_520,Student,EEE,1,Female,2023-02-16 00:00:00
+STU1521,Student_521,Student,CSE,4,Female,2023-02-16 12:00:00
+STU1522,Student_522,Student,MBA,3,Female,2023-02-17 00:00:00
+STU1523,Student_523,Student,Civil,3,Male,2023-02-17 12:00:00
+STU1524,Student_524,Student,Civil,4,Male,2023-02-18 00:00:00
+STU1525,Student_525,Student,ECE,4,Male,2023-02-18 12:00:00
+STU1526,Student_526,Student,CSE,3,Male,2023-02-19 00:00:00
+STU1527,Student_527,Student,CSE,4,Female,2023-02-19 12:00:00
+STU1528,Student_528,Student,AI & DS,3,Female,2023-02-20 00:00:00
+STU1529,Student_529,Student,Civil,3,Female,2023-02-20 12:00:00
+STU1530,Student_530,Student,Civil,3,Female,2023-02-21 00:00:00
+STU1531,Student_531,Student,MBA,3,Male,2023-02-21 12:00:00
+STU1532,Student_532,Student,MBA,1,Female,2023-02-22 00:00:00
+STU1533,Student_533,Student,ECE,4,Male,2023-02-22 12:00:00
+STU1534,Student_534,Student,Mechanical,4,Female,2023-02-23 00:00:00
+STU1535,Student_535,Student,MBA,1,Female,2023-02-23 12:00:00
+STU1536,Student_536,Student,Civil,4,Female,2023-02-24 00:00:00
+STU1537,Student_537,Student,CSE,1,Male,2023-02-24 12:00:00
+STU1538,Student_538,Student,ECE,2,Female,2023-02-25 00:00:00
+STU1539,Student_539,Student,AI & DS,3,Female,2023-02-25 12:00:00
+STU1540,Student_540,Student,MBA,1,Female,2023-02-26 00:00:00
+STU1541,Student_541,Student,EEE,4,Female,2023-02-26 12:00:00
+STU1542,Student_542,Student,CSE,4,Female,2023-02-27 00:00:00
+STU1543,Student_543,Student,EEE,2,Male,2023-02-27 12:00:00
+STU1544,Student_544,Student,EEE,1,Female,2023-02-28 00:00:00
+STU1545,Student_545,Student,CSE,2,Female,2023-02-28 12:00:00
+STU1546,Student_546,Student,AI & DS,3,Female,2023-03-01 00:00:00
+STU1547,Student_547,Student,EEE,4,Female,2023-03-01 12:00:00
+STU1548,Student_548,Student,ECE,3,Female,2023-03-02 00:00:00
+STU1549,Student_549,Student,Mechanical,1,Female,2023-03-02 12:00:00
+STU1550,Student_550,Student,ECE,3,Female,2023-03-03 00:00:00
+STU1551,Student_551,Student,Civil,2,Female,2023-03-03 12:00:00
+STU1552,Student_552,Student,ECE,3,Male,2023-03-04 00:00:00
+STU1553,Student_553,Student,ECE,1,Male,2023-03-04 12:00:00
+STU1554,Student_554,Student,Civil,3,Female,2023-03-05 00:00:00
+STU1555,Student_555,Student,CSE,2,Female,2023-03-05 12:00:00
+STU1556,Student_556,Student,AI & DS,4,Female,2023-03-06 00:00:00
+STU1557,Student_557,Student,AI & DS,2,Male,2023-03-06 12:00:00
+STU1558,Student_558,Student,Mechanical,3,Female,2023-03-07 00:00:00
+STU1559,Student_559,Student,EEE,4,Female,2023-03-07 12:00:00
+STU1560,Student_560,Student,Mechanical,1,Female,2023-03-08 00:00:00
+STU1561,Student_561,Student,CSE,4,Female,2023-03-08 12:00:00
+STU1562,Student_562,Student,AI & DS,3,Female,2023-03-09 00:00:00
+STU1563,Student_563,Student,AI & DS,1,Male,2023-03-09 12:00:00
+STU1564,Student_564,Student,CSE,2,Female,2023-03-10 00:00:00
+STU1565,Student_565,Student,EEE,3,Female,2023-03-10 12:00:00
+STU1566,Student_566,Student,CSE,1,Female,2023-03-11 00:00:00
+STU1567,Student_567,Student,ECE,3,Male,2023-03-11 12:00:00
+STU1568,Student_568,Student,MBA,2,Female,2023-03-12 00:00:00
+STU1569,Student_569,Student,CSE,3,Male,2023-03-12 12:00:00
+STU1570,Student_570,Student,ECE,1,Female,2023-03-13 00:00:00
+STU1571,Student_571,Student,Mechanical,4,Female,2023-03-13 12:00:00
+STU1572,Student_572,Student,CSE,4,Female,2023-03-14 00:00:00
+STU1573,Student_573,Student,EEE,4,Female,2023-03-14 12:00:00
+STU1574,Student_574,Student,Civil,3,Female,2023-03-15 00:00:00
+STU1575,Student_575,Student,MBA,1,Male,2023-03-15 12:00:00
+STU1576,Student_576,Student,AI & DS,3,Female,2023-03-16 00:00:00
+STU1577,Student_577,Student,MBA,1,Female,2023-03-16 12:00:00
+STU1578,Student_578,Student,ECE,1,Female,2023-03-17 00:00:00
+STU1579,Student_579,Student,CSE,2,Male,2023-03-17 12:00:00
+STU1580,Student_580,Student,ECE,2,Male,2023-03-18 00:00:00
+STU1581,Student_581,Student,MBA,3,Female,2023-03-18 12:00:00
+STU1582,Student_582,Student,ECE,3,Male,2023-03-19 00:00:00
+STU1583,Student_583,Student,CSE,2,Female,2023-03-19 12:00:00
+STU1584,Student_584,Student,EEE,1,Female,2023-03-20 00:00:00
+STU1585,Student_585,Student,CSE,4,Male,2023-03-20 12:00:00
+STU1586,Student_586,Student,AI & DS,2,Male,2023-03-21 00:00:00
+STU1587,Student_587,Student,AI & DS,2,Female,2023-03-21 12:00:00
+STU1588,Student_588,Student,AI & DS,1,Female,2023-03-22 00:00:00
+STU1589,Student_589,Student,AI & DS,3,Female,2023-03-22 12:00:00
+STU1590,Student_590,Student,AI & DS,3,Male,2023-03-23 00:00:00
+STU1591,Student_591,Student,EEE,1,Female,2023-03-23 12:00:00
+STU1592,Student_592,Student,CSE,1,Female,2023-03-24 00:00:00
+STU1593,Student_593,Student,CSE,3,Female,2023-03-24 12:00:00
+STU1594,Student_594,Student,Civil,3,Female,2023-03-25 00:00:00
+STU1595,Student_595,Student,ECE,1,Female,2023-03-25 12:00:00
+STU1596,Student_596,Student,EEE,4,Male,2023-03-26 00:00:00
+STU1597,Student_597,Student,AI & DS,1,Female,2023-03-26 12:00:00
+STU1598,Student_598,Student,CSE,2,Female,2023-03-27 00:00:00
+STU1599,Student_599,Student,AI & DS,4,Female,2023-03-27 12:00:00
+STU1600,Student_600,Student,AI & DS,2,Male,2023-03-28 00:00:00
+STU1601,Student_601,Student,CSE,3,Female,2023-03-28 12:00:00
+STU1602,Student_602,Student,AI & DS,2,Female,2023-03-29 00:00:00
+STU1603,Student_603,Student,AI & DS,1,Male,2023-03-29 12:00:00
+STU1604,Student_604,Student,AI & DS,4,Male,2023-03-30 00:00:00
+STU1605,Student_605,Student,ECE,2,Male,2023-03-30 12:00:00
+STU1606,Student_606,Student,CSE,4,Male,2023-03-31 00:00:00
+STU1607,Student_607,Student,CSE,1,Female,2023-03-31 12:00:00
+STU1608,Student_608,Student,ECE,1,Male,2023-04-01 00:00:00
+STU1609,Student_609,Student,EEE,1,Female,2023-04-01 12:00:00
+STU1610,Student_610,Student,AI & DS,3,Male,2023-04-02 00:00:00
+STU1611,Student_611,Student,Mechanical,2,Male,2023-04-02 12:00:00
+STU1612,Student_612,Student,EEE,4,Male,2023-04-03 00:00:00
+STU1613,Student_613,Student,AI & DS,2,Female,2023-04-03 12:00:00
+STU1614,Student_614,Student,Civil,4,Female,2023-04-04 00:00:00
+STU1615,Student_615,Student,MBA,1,Female,2023-04-04 12:00:00
+STU1616,Student_616,Student,AI & DS,4,Male,2023-04-05 00:00:00
+STU1617,Student_617,Student,CSE,3,Male,2023-04-05 12:00:00
+STU1618,Student_618,Student,Civil,3,Female,2023-04-06 00:00:00
+STU1619,Student_619,Student,Mechanical,4,Female,2023-04-06 12:00:00
+STU1620,Student_620,Student,CSE,3,Female,2023-04-07 00:00:00
+STU1621,Student_621,Student,CSE,3,Male,2023-04-07 12:00:00
+STU1622,Student_622,Student,CSE,1,Male,2023-04-08 00:00:00
+STU1623,Student_623,Student,ECE,1,Female,2023-04-08 12:00:00
